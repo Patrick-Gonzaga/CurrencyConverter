@@ -1,0 +1,63 @@
+# Cria/sobrescreve o arquivo .gitignore com as regras do Flutter
+@"
+# Flutter
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+**/android/app/src/main/java/io/flutter/plugins/
+**/android/app/src/main/kotlin/io/flutter/plugins/
+**/android/app/src/profile/
+**/android/app/src/debug/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/App.framework
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+
+# Android
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/android/app/src/main/jniLibs/
+**/android/app/src/main/assets/
+**/android/app/src/nativeLibs/
+**/android/key.properties
+*.jks
+
+# iOS
+**/ios/Pods/
+**/ios/Runner/Assets.xcassets/AppIcon.appiconset/
+**/ios/Runner/Assets.xcassets/LaunchImage.imageset/
+**/ios/Runner/Base.lproj/LaunchScreen.storyboard
+
+# Arquivos de configuração local
+.env
+.env.local
+.env.production
+
+# Arquivos do IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Arquivos temporários
+*.tmp
+*.temp
+"@ | Out-File -FilePath .gitignore -Encoding UTF8
